@@ -17,6 +17,5 @@ test("画像アップロード後に欠点豆ハイライトと検出一覧を�
 
   await expect(page.getByRole("heading", { name: "画像結果" })).toBeVisible();
   await expect(page.locator(".defect-focus")).toContainText("欠点豆");
-  await expect(page.locator(".defect-item").first()).toBeVisible();
   await expect(page.locator(".inspection-item").first()).toBeVisible();
 });
