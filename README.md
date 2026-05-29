@@ -17,6 +17,11 @@ python3 -m pip install -r requirements.txt
 python3 -m uvicorn app.main:app --reload --port 8000
 ```
 
+必要に応じて以下の環境変数を設定できます。
+
+- `CORS_ALLOW_ORIGINS`: カンマ区切りの許可オリジン（既定: `http://localhost:3000,http://127.0.0.1:3000,http://localhost:3100,http://127.0.0.1:3100`）
+- `MAX_UPLOAD_BYTES`: 1ファイルあたりの最大アップロードサイズ（既定: `10485760` = 10MB）
+
 ### Frontend
 
 ```bash
