@@ -1,0 +1,13 @@
+node_modules
+.next
+dist
+coverage
+__pycache__
+*.pyc
+.pytest_cache
+backend/.venv
+frontend/.next
+frontend/node_modules
+frontend/.turbo
+frontend/tsconfig.tsbuildinfo
+.DS_Store
